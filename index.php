@@ -18,6 +18,8 @@
     <label for="senha">Senha</label>
     <input type="password" name="senha">
 
+    <button type="submit">Entrar</button>
+
     </form>
     
 </body>
